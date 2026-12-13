@@ -2,15 +2,19 @@
 
 
 # Hi There!👋 I'm Shivansh Bhatia <img align="right" alt="Your Image" width="450px" src="spidertocat.png" />
-**`Digital Designer (Developer/Graphics/Coder)`**
+**Software Developer | Java, Spring Boot & React**
 <br>
 
-In my second year, I'm passionate about tech design and coding. Coding is not just a skill but an art, allowing me to express creativity and constantly refine my abilities. It's a dynamic journey where challenges are opportunities for learning and growth in the ever-evolving tech landscape.
+I’m a 2026 Computer Science graduate from Chitkara University. I build web apps with React and REST APIs with Java and Spring Boot. I’m open to entry-level frontend, backend, and full-stack roles.
+
+#### Projects
+- **DineFlow:** Built React interfaces for restaurant ordering and kitchen and admin dashboards, with real-time updates via Socket.IO and offline order sync.
+- **Event Management System:** Built a React and Node.js platform for event registration and attendance, used by 10+ university clubs.
 - 📫 How to reach me: **shivanshbhatia9568@gmail.com**
 - ⚡ Fun fact: **I think I am Creative 😁.**
 
 #### connect with me 🤝:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://https://www.linkedin.com/in/shivansh-bhatia-704569267/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shivansh-bhatia-704569267/)
 
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/shivansh_bhatia_/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-%23FFA116.svg?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/shivansh_bhatia_/)
